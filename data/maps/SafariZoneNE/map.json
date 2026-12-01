@@ -2,7 +2,7 @@
   "id": "MAP_SAFARI_ZONE_NE",
   "name": "SafariZoneNE",
   "layout": "LAYOUT_SAFARI_ZONE_NE",
-  "music": "MUS_MT_PYRE",
+  "music": "OC_FROZEN",
   "region_map_section": "MAPSEC_KANTO_SAFARI_ZONE",
   "requires_flash": false,
   "weather": "WEATHER_SNOW",
