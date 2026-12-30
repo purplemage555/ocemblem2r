@@ -453,13 +453,13 @@ static const u8 sDebugText_Continue[] =      _("Continue…");
 //Time Menu
 
 static const u8 *const gDayNameStringsTable[WEEKDAY_COUNT] = {
-    COMPOUND_STRING("Sunday"),
-    COMPOUND_STRING("Monday"),
-    COMPOUND_STRING("Tuesday"),
-    COMPOUND_STRING("Wednesday"),
-    COMPOUND_STRING("Thursday"),
-    COMPOUND_STRING("Friday"),
-    COMPOUND_STRING("Saturday"),
+    COMPOUND_STRING("Sundas"),
+    COMPOUND_STRING("Morndas"),
+    COMPOUND_STRING("Tirdas"),
+    COMPOUND_STRING("Middas"),
+    COMPOUND_STRING("Turdas"),
+    COMPOUND_STRING("Fredas"),
+    COMPOUND_STRING("Loredas"),
 };
 
 static const u8 *const gTimeOfDayStringsTable[TIMES_OF_DAY_COUNT] = {

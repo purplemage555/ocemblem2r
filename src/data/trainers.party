@@ -1400,7 +1400,7 @@ Nature: Modest
 === TRAINER_OC_R7_LIZARD ===
 Name: Carla
 Class: Scientist
-Pic: Cooltrainer FB
+Pic: Connors
 Gender: Female
 Music: Cool
 Items: Super Potion / Fresh Water / Paralyze Heal / X Attack
@@ -1429,18 +1429,18 @@ Nature: Adamant
 === TRAINER_OC_R7_SAND ===
 Name: Flint
 Class: Engineer
-Pic: Engineer Frlg
+Pic: Marko
 Gender: Male
 Music: Male
 Items: Fresh Water / Potion / Antidote / X Defense
 AI: Ace Pokemon
 
-Golett (M) @ Soft Sand
+Golett @ Soft Sand
 Level: 21
 Ball: Heavy
 Nature: Serious
 
-Baltoy (M) @ Soft Sand
+Baltoy @ Soft Sand
 Level: 23
 Ball: Heavy
 Nature: Rash
@@ -1507,7 +1507,7 @@ Nature: Modest
 === TRAINER_OC_R7_GOBLIN ===
 Name: Norman
 Class: Scientist
-Pic: Gentleman
+Pic: Osborn
 Gender: Male
 Music: Rich
 Items: Hyper Potion / X Attack / X Special / X Speed
@@ -1547,7 +1547,7 @@ Nature: Naughty
 === TRAINER_OC_R7_OCTOPUS ===
 Name: Olivia
 Class: Scientist
-Pic: Cooltrainer F
+Pic: Octavius
 Gender: Female
 Music: Cool
 Items: Super Potion / Lemonade / Paralyze Heal / X Special
@@ -1587,7 +1587,7 @@ Nature: Sassy
 === TRAINER_OC_R7_ELECTRO ===
 Name: Max
 Class: Scientist
-Pic: Scientist A
+Pic: Dillon
 Gender: Male
 Music: Cool
 Items: Soda Pop / X Attack / X Special / X Speed
